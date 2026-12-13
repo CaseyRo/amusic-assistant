@@ -78,5 +78,5 @@
 
 ## Workflow follow-up
 
-- Archive the change after review with `/opsx:archive`.
+- Archive the change after review with `/openspec-archive-change`.
 - Consider `tailscale serve` HTTPS for the MA host to unlock the Chromium always-on-top window outside localhost.
