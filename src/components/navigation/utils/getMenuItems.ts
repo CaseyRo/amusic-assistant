@@ -12,6 +12,7 @@ import {
   Folder,
   ListMusic,
   MicVocal,
+  MonitorPlay,
   Music2,
   PartyPopper,
   Podcast,
@@ -163,6 +164,15 @@ const MENU_ITEM_REGISTRY: MenuItemDefinition[] = [
     label: "radios",
     icon: Radio,
     path: "/radios",
+    isLibraryNode: true,
+    group: "library",
+  },
+  // amusic: radio stations that also send a live picture
+  {
+    id: "live_streams",
+    label: "live_streams",
+    icon: MonitorPlay,
+    path: "/live-streams",
     isLibraryNode: true,
     group: "library",
   },

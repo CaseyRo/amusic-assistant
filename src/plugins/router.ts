@@ -420,6 +420,12 @@ export const routes: RouteRecordRaw[] = [
           },
         ],
       },
+      // amusic: radio stations that also send a live picture
+      {
+        path: "/live-streams",
+        name: "live_streams",
+        component: () => import("@/amusic/components/LiveStreams.vue"),
+      },
       {
         path: "/radios",
         children: [
